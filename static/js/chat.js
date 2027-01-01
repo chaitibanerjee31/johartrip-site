@@ -202,7 +202,7 @@
       else h = '<p>Based on what you told me' + (summary().length ? ' (' + esc(summary().join('; ')) + ')' : '') + ', these fit best:</p>' + r.map(card).join('');
     }
     var pls = st.places.filter(function (p) { return p[0] !== '@'; });
-    if (pls.length) h += '<p><a class="btn gold sm" href="/trip-planner/?add=' + encodeURIComponent(pls.slice(0, 4).join(',')) + (st.days ? '&days=' + st.days : '') + (st.from ? '&from=' + encodeURIComponent(st.from) : '') + '">Make a timed itinerary</a></p>';
+    if (pls.length) h += '<p><a class="btn gold sm" href="/trip-planner/?add=' + encodeURIComponent(pls.slice(0, 4).join(',')) + (st.days ? '&days=' + st.days : '') + (st.from ? '&from=' + encodeURIComponent(st.from) : '') + '">Make a timed itinerary</a> <a class="btn ghost" href="/book/">Book stays and travel</a></p>';
     var q = missing();
     if (!st.from) q.push('Which city will you start from?');
     if (q.length) h += '<p class="cc-q">To narrow this down: ' + q.map(esc).join(' ') + '</p>';

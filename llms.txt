@@ -11,6 +11,7 @@ Contact: contact@johartrip.com
 - [Best time to visit](https://johartrip.com/best-time-to-visit/): where to go each month
 - [Permits and rules](https://johartrip.com/permits-and-rules/): permits, registration and local rules with sources
 - [Trip planner](https://johartrip.com/trip-planner/): day-by-day plan builder
+- [Book your trip](https://johartrip.com/book/): booking sites for stays, flights, buses and trains; partner links are labelled
 - [Homestays](https://johartrip.com/collections/homestay/): village homestay regions
 - [How we verify](https://johartrip.com/how-we-verify/): how information is checked and labelled
 - [List your business](https://johartrip.com/list-your-business/): paid, labelled listings for stays and operators
