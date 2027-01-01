@@ -4,6 +4,7 @@
   var els = [].slice.call(document.querySelectorAll('[data-like]'));
   if (!EP || !els.length) return;
   var mine = {}; try { mine = JSON.parse(localStorage.getItem('jt_likes') || '{}'); } catch (e) {}
+  function vid() { var v = ''; try { v = localStorage.getItem('jt_vid') || ''; if (!v) { v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now().toString(16)).toLowerCase(); localStorage.setItem('jt_vid', v); } } catch (e) {} return /^[a-f0-9-]{20,40}$/.test(v) ? v : ''; }
   function save() { try { localStorage.setItem('jt_likes', JSON.stringify(mine)); } catch (e) {} }
   function paint(b, n) {
     var on = !!mine[b.getAttribute('data-like')];
@@ -24,7 +25,7 @@
       var k = b.getAttribute('data-like'), on = !mine[k];
       if (on) mine[k] = 1; else delete mine[k]; save();
       paint(b, Math.max(0, (+b.dataset.n || 0) + (on ? 1 : -1)));
-      fetch(EP + '/like', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: k, on: on }) })
+      fetch(EP + '/like', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: k, on: on, vid: vid() }) })
         .then(function (r) { return r.json(); }).then(function (d) { if (typeof d.count === 'number') paint(b, d.count); }).catch(function () {});
     });
   });
