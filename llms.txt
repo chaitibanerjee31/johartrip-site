@@ -1,6 +1,6 @@
 # JoharTrip
 
-> Pilgrimages, journeys & travel guides across India. Free travel and pilgrimage guides for India: how to reach, best months, things to do, permits and rules, and village homestays. Updated 2027-01-02.
+> Pilgrimages, journeys & travel guides across India. Free travel and pilgrimage guides for India and, increasingly, Asia: how to reach, best months, things to do, permits and rules, and village homestays. Updated 2027-01-02.
 
 Contact: contact@johartrip.com
 
@@ -49,6 +49,7 @@ Contact: contact@johartrip.com
 - [Jaisalmer, Rajasthan](https://johartrip.com/destinations/jaisalmer/): Jaisalmer is a sandstone town in the Thar Desert, with a living fort, carved havelis and dunes where visitors camp under the stars. Winter nights are cold, but days are pleasant, which makes November to February the best window. (last checked 2026-11-09)
 - [Jibhi and Tirthan Valley homestays, Himachal Pradesh](https://johartrip.com/destinations/jibhi-tirthan-homestays/): Jibhi and the Tirthan Valley, near the Great Himalayan National Park, are known for wooden homestays, river walks, waterfalls and quiet village life in the Banjar region of Kullu district. (last checked 2026-11-09)
 - [Kamakhya (Guwahati), Assam](https://johartrip.com/destinations/kamakhya/): Kamakhya temple on Nilachal hill in Guwahati is one of the most important Shakti Peethas and the centre of Tantric worship, famous for the Ambubachi Mela. (last checked 2026-11-09)
+- [Kathmandu, Bagmati Province](https://johartrip.com/destinations/kathmandu/): Kathmandu is Nepal's capital and the most popular first stop for Indian travellers abroad. Indian citizens do not need a visa, the airport is a short flight from several Indian cities, and the valley packs in Pashupatinath, Boudhanath, Durbar Square and the lanes of Thamel. (last checked 2027-01-02)
 - [Kaziranga National Park, Assam](https://johartrip.com/destinations/kaziranga/): Kaziranga is a UNESCO World Heritage site and home to the world's largest population of one-horned rhinos. The park opens for the dry season in about November and runs until April. (last checked 2026-11-09)
 - [Kedarnath, Uttarakhand](https://johartrip.com/destinations/kedarnath/): Kedarnath, highest of the twelve Jyotirlingas, sits beneath snow peaks at the head of the Mandakini valley and is reached by a mountain trek from Gaurikund. (last checked 2026-11-09)
 - [Kinnaur homestays: Sangla, Chitkul and Kalpa, Himachal Pradesh](https://johartrip.com/destinations/kinnaur-homestays/): Sangla, Chitkul and Kalpa in Kinnaur offer homestays among apple orchards, wooden temples and views of the Kinner Kailash range. (last checked 2026-11-09)
